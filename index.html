@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>THE HAUNTED HAVEN</title>
+
+    <link rel="stylesheet" href="public/css/style.css">
+
+    <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+      }
+    }
+    </script>
+</head>
+
+<body>
+
+    <div id="game-container">
+
+        <!-- Main Menu -->
+
+        <section id="main-menu">
+
+            <div class="game-logo">
+                <h1>THE HAUNTED HAVEN</h1>
+                <p>ENTER IF YOU DARE</p>
+            </div>
+
+            <div class="menu-buttons">
+
+                <button id="play-btn">PLAY GAME</button>
+
+                <button id="multiplayer-btn">MULTIPLAYER</button>
+
+                <button id="settings-btn">SETTINGS</button>
+
+                <button id="credits-btn">CREDITS</button>
+
+            </div>
+
+            <div class="version">
+                VERSION 0.1.0 | PRE-ALPHA
+            </div>
+
+        </section>
+
+        <!-- Game Screen -->
+
+        <section id="game-screen" hidden>
+
+            <div id="game-canvas"></div>
+
+            <div id="game-hud">
+
+                <div class="objective">
+                    OBJECTIVE: COLLECT 3 ESCAPE ORBS
+                    <p id="orb-counter">ORBS: 0 / 3</p>
+                </div>
+
+                <div class="fear-container">
+                    FEAR LEVEL
+                    <div class="fear-bar">
+                        <div id="fear-fill"></div>
+                    </div>
+                </div>
+
+                <div id="mobile-controls">
+                    <div id="joystick">MOVE</div>
+
+                    <div class="action-buttons">
+                        <button id="interact-btn">INTERACT</button>
+                        <button id="sprint-btn">RUN</button>
+                        <button id="crouch-btn">CROUCH</button>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script type="module" src="public/js/game.js"></script>
+
+</body>
+</html>
